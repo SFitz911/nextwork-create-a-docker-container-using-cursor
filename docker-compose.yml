@@ -1,0 +1,13 @@
+# PostgreSQL + Adminer (web UI at http://localhost:8081). Local practice credentials only; change them for anything real.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: nextwork
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-secretpass123}
+    ports: ["5434:5432"]
+  adminer:
+    image: adminer
+    ports: ["8081:8080"]
+    depends_on: [db]

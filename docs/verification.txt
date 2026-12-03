@@ -1,0 +1,13 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python verify_docker_mcp.py 2>/dev/null
+
+tools: ['create-container', 'deploy-compose', 'get-logs', 'list-containers']
+All Docker Containers:
+e7d2db7ee869 - docker-mcp-adminer-1 - running
+6ceff7d7a2bf - docker-mcp-db-1 - running
+6362b2898032 - my-db - running
+
+Debug Info:
+Listing all Docker containers
+DOCKER MCP OK
+
+[exit code 0]

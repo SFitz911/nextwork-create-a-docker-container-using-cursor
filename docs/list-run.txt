@@ -1,0 +1,9 @@
+tool call> list-containers {}
+tool result> All Docker Containers:
+6362b2898032 - my-db - running
+
+Debug Info:
+Listing all Docker containers
+assistant> I have the following Docker containers running on your system:
+
+- 6362b2898032 - my-db - running
